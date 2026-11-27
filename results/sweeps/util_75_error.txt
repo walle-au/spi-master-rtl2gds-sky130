@@ -1,0 +1,4 @@
+[21:14:47] [E] [DPL-0036] Detailed placement failed.             openroad.py:312
+[21:14:47] [E] The following error was encountered while running __main__.py:189
+               [DPL-0036] Detailed placement failed.                            
+[21:14:47] [E] LibreLane will now quit.                          __main__.py:190

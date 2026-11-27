@@ -1,0 +1,12 @@
+{
+  "DESIGN_NAME": "spi_master",
+  "VERILOG_FILES": ["dir::src/spi_master.sv"],
+  "CLOCK_PORT": "clk_i",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 55,
+  "MAX_FANOUT_CONSTRAINT": 6,
+  "pdk::sky130*": {
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd"
+  }
+}

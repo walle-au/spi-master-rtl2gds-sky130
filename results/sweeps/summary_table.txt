@@ -1,0 +1,10 @@
+run          periodo  setupWS      TNS  #vio  holdWS  slew  util%  cable  DRC   Tmin     Fmax
+clk_10ns       10.00     2.13     0.00     0   0.115    33   57.0   4415    0   7.87    127MHz
+clk_3.5ns       3.50    -1.75   -54.21    33   0.119    22   65.2   4797    0   5.25    190MHz
+clk_3ns         3.00    -2.28   -70.96    33   0.118    22   66.0   4846    0   5.28    189MHz
+clk_4ns         4.00    -1.25   -37.71    33   0.119    22   65.3   4807    0   5.25    190MHz
+clk_5ns         5.00    -0.45    -8.78    30   0.028    11   61.6   4661    0   5.45    184MHz
+clk_7ns         7.00     0.15     0.00     0   0.115    11   57.0   4451    0   6.85    146MHz
+util_60        20.00     9.91     0.00     0   0.117    76   85.9   6432    0  10.09     99MHz
+util_75       ** el flujo no terminó, revisá log_util_75.txt **
+util_90       ** el flujo no terminó, revisá log_util_90.txt **

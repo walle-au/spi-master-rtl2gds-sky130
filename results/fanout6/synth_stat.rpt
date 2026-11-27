@@ -1,0 +1,53 @@
+144. Printing statistics.
+
+=== spi_master ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      163        - wires
+      184        - wire bits
+       33        - public wires
+       54        - public wire bits
+       11        - ports
+       32        - port bits
+      164 1.89E+03 cells
+        9   90.086   sky130_fd_sc_hd__a21bo_2
+        1   11.261   sky130_fd_sc_hd__a21boi_2
+        3   26.275   sky130_fd_sc_hd__a21o_2
+        2   17.517   sky130_fd_sc_hd__a21oi_2
+        7   78.826   sky130_fd_sc_hd__a2bb2o_2
+       10   87.584   sky130_fd_sc_hd__a31o_2
+        2   25.024   sky130_fd_sc_hd__a31oi_2
+        1   11.261   sky130_fd_sc_hd__a32o_2
+        9   67.565   sky130_fd_sc_hd__and2_2
+        3   22.522   sky130_fd_sc_hd__and3_2
+        1    10.01   sky130_fd_sc_hd__and3b_2
+        4   40.038   sky130_fd_sc_hd__and4_2
+        2   22.522   sky130_fd_sc_hd__and4b_2
+       33  701.923   sky130_fd_sc_hd__dfxtp_2
+        5   18.768   sky130_fd_sc_hd__inv_2
+        8   90.086   sky130_fd_sc_hd__mux2_1
+       16  100.096   sky130_fd_sc_hd__nand2_2
+        2   20.019   sky130_fd_sc_hd__nand3_2
+        1   11.261   sky130_fd_sc_hd__nand3b_2
+        1   12.512   sky130_fd_sc_hd__nand4_2
+        3   18.768   sky130_fd_sc_hd__nor2_2
+        1    10.01   sky130_fd_sc_hd__nor3_2
+        1   12.512   sky130_fd_sc_hd__o2111a_2
+       10  100.096   sky130_fd_sc_hd__o211a_2
+        3   26.275   sky130_fd_sc_hd__o21a_2
+        1    8.758   sky130_fd_sc_hd__o21ai_2
+        1   11.261   sky130_fd_sc_hd__o221a_2
+        1    10.01   sky130_fd_sc_hd__o22a_2
+        1   11.261   sky130_fd_sc_hd__o311a_2
+        1   12.512   sky130_fd_sc_hd__o31ai_2
+        6   37.536   sky130_fd_sc_hd__or2_2
+        8   60.058   sky130_fd_sc_hd__or3_2
+        1    8.758   sky130_fd_sc_hd__or3b_2
+        2   32.531   sky130_fd_sc_hd__xnor2_2
+        4   65.062   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\spi_master': 1890.563200
+     of which used for sequential elements: 701.923200 (37.13%)
+
